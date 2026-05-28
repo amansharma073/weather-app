@@ -4,6 +4,11 @@ A modern and responsive Weather App built using HTML, CSS, and JavaScript.
 This app fetches real-time weather data using the OpenWeather API and provides a clean glassmorphism UI with dynamic weather updates.
 
 ---
+## Live Demo
+
+[View Live Project](https://weather-app-phi-seven-72.vercel.app/)
+
+---
 
 ## Features
 
