@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.12/css/weather-icons.min.css">
+
+</head>
+
+<body>
+
+<div class="big-container">
+    <h1>Weather App</h1>
+    <!-- SEARCH -->
+
+    <div class="search">
+
+        <div class="icon">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+        <input type="text"
+        placeholder="Search for a city...">
+
+        <button>Search</button>
+
+    </div>
+
+    <!-- MAIN WEATHER CARD -->
+
+    <div class="main-container">
+
+        <div class="main-info">
+
+            <div class="loca-info">
+
+                <div class="city">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <span>Uttarakhand, IN</span>
+
+                </div>
+
+                <p id="date">
+                    Sunday, 26 May 2026
+                </p>
+
+                <p id="time">
+                    00:00:00 AM
+                </p>
+
+            </div>
+
+            <div class="curr-loc">
+
+                <p>Current Location</p>
+
+            </div>
+
+        </div>
+
+        <!-- WEATHER -->
+
+        <div class="weather-main">
+
+            <div class="weather-icon">
+   <i id="weather-icon" class="wi wi-day-sunny"></i>
+   </div>
+
+            <div class="temp-info">
+
+                <h1>32°C</h1>
+
+                <p id="temp-weather">Partly Cloudy</p>
+
+                <p id="temp-feelslike">Feels Like 35°C</p>
+
+            </div>
+
+        </div>
+
+        <!-- STATS -->
+
+        <div class="stats">
+
+            <div class="card">
+                <div class="card-icon">
+                <i class="fa-solid fa-droplet"></i>
+                <p>Humidity</p></div>
+                
+
+                <h3 id="humidity">65%</h3>
+
+            </div>
+
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fa-solid fa-wind"></i>
+                    <p>Wind Speed</p>
+                </div>
+                <h3 id="wind">12 km/h</h3>
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fa-solid fa-temperature-quarter"></i>
+                    <p>Feels Like</p>
+                </div>
+                <h3 id="feelslike">35°C</h3>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <p>Pressure</p>
+                </div>
+                <h3 id="pressure">1008 hPa</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RECENT SEARCH -->
+
+    <div class="recent-card">
+        <div class="recent">
+        <i class="fa-solid fa-clock-rotate-left"></i>
+        <h4>Recent Searches</h4></div>
+        
+
+        <div class="recent-wrapper">  
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+
+    <div class="footer">
+        <p>
+            Data provided by OpenWeatherMap
+        </p>
+        <p>
+            © 2026 Weather App
+        </p>
+    </div>
+</div>
+<script src="app.js"></script>
+
+</body>
+</html>
